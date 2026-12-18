@@ -77,7 +77,7 @@
 "R85,R86","10k","Resistor_SMD:R_0603_1608Metric","2","UNI-ROYAL(Uniroyal Elec) 0603WAF1002T5E (10k ohm 1% 0603)","C25804",""
 "R87,R88","1k","Resistor_SMD:R_0603_1608Metric","2","UNI-ROYAL(Uniroyal Elec) 0603WAF1001T5E (1k ohm 1% 0603)","C21190",""
 "SW1","RotaryEncoder_EC11E","Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm","1","EC11E series","","Physical UI dial (part not chosen)"
-"SW2","SW_SPDT","Button_Switch_SMD:Nidec_Copal_CAS-120A","1","Nidec Copal CAS-120A1 (JLC stock 0: Digi-Key, hand-solder)","",""
+"SW2","SW_SPDT","V3_Parts:SW_Slide_SPDT_Angled_CK_OS102011MA1Q_Pins31","1","C&K OS102011MA1QN1 (right-angle THT slide switch, lever 4 mm past the board edge; hand-solder)","",""
 "SW3,SW4","BOOTSEL","Button_Switch_THT:SW_PUSH_6mm","2","Omron B3F-1000 (or any 6x6 mm THT tactile, 6.5 x 4.5 mm pin grid)","",""
 "SW5","RESET","Button_Switch_THT:SW_PUSH_6mm","1","Omron B3F-1000 (or any 6x6 mm THT tactile, 6.5 x 4.5 mm pin grid)","",""
 "TP1,TP24,TP36,TP41","scope ground","TestPoint:TestPoint_Keystone_5015_Micro_Mini","4","Keystone 5015 (SMD test loop)","C2906768",""

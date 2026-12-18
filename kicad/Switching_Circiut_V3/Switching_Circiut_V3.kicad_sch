@@ -67444,7 +67444,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+		(property "Footprint" "V3_Parts:SW_Slide_SPDT_Angled_CK_OS102011MA1Q_Pins31"
 			(at 278.13 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -67483,7 +67483,7 @@
 		(pin "2"
 			(uuid "20439b8b-81e0-4460-a008-b5a5bda052ed")
 		)
-		(property "MPN" "Nidec Copal CAS-120A1 (JLC stock 0: Digi-Key, hand-solder)"
+		(property "MPN" "C&K OS102011MA1QN1 (right-angle THT slide switch, lever 4 mm past the board edge; hand-solder)"
 			(at 278.13 261.62 0)
 			(hide yes)
 			(show_name no)

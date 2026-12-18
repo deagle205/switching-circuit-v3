@@ -11,7 +11,7 @@ B4B-XH-A,JST Sales America,1,J12,main,XH 4-pin 2.5 mm vertical header (OLED),"TH
 AP63203WU-7,Diodes Incorporated,1,U20,main,"3.3 V 2 A buck, TSOT-23-6","SMD, JLC has 0 stock: hand-solder"
 R1S-0512-R,RECOM Power,2,"PS1,PS2",high,"1 W isolated DC/DC 5 V -> 12 V, SMD-5","SMD, JLC has 0 stock: hand-solder"
 WSK25125L000FEA,Vishay Dale,4,"R1,R2,R3,R4",high/low,5 mOhm 1% 1 W 4-terminal 2512 shunt,"SMD, JLC has 2 in stock: hand-solder"
-CAS-120A1,Nidec Copal Electronics,1,SW2,main,"SPDT slide switch, J-lead SMD (POWER)","SMD, JLC has 0 stock: hand-solder"
+OS102011MA1QN1,C&K,1,SW2,main,"SPDT right-angle slide switch (POWER), lever 4 mm past the top board edge for a case slot","THT, hand-solder"
 3002,Keystone Electronics,1,BT1,main,"CR2032 coin cell holder, SMD","SMD, JLC has 0 stock: hand-solder"
 CR2032,"(any, e.g. Panasonic CR-2032/BN)",1,BT1 (cell),main,CR2032 lithium coin cell,goes in BT1
 "(2x07 IDC ribbon socket, 2.54 mm)",(pick on Digi-Key),4,cables J15-J16,-,"IDC female socket for 1.27 mm ribbon, 14 pos (2 per cable)","with 14-way 1.27 mm flat ribbon, or buy a pre-made 2x07 IDC cable"
