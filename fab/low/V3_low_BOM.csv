@@ -1,0 +1,8 @@
+Comment,Designator,Footprint,LCSC Part #,Quantity,MPN,JLC library
+100nF,"C96,C97,C98,C101",C_0603_1608Metric,C14663,4,YAGEO CC0603KRX7R9BB104 (100nF 50V X7R),base
+10uF 25V,"C99,C100",C_0805_2012Metric,C15850,2,Samsung Electro-Mechanics CL21A106KAYNNNE (10uF 25V X5R),base
+Q3 (low side),"Q5,Q6",TDSON-8-1,C2868471,2,TI CSD17573Q5B (LCSC lists the T reel: CSD17573Q5BT),expand
+10R,"R26,R28",R_0603_1608Metric,C22859,2,UNI-ROYAL(Uniroyal Elec) 0603WAF100JT5E (10 ohm 1% 0603),base
+10KR,"R27,R29",R_0603_1608Metric,C25804,2,UNI-ROYAL(Uniroyal Elec) 0603WAF1002T5E (10k ohm 1% 0603),base
+scope ground,TP36,TestPoint_Keystone_5015_Micro_Mini,C2906768,1,Keystone 5015 (SMD test loop),expand
+Si8271GB-IS,"U3,U4",SOIC-8_3.9x4.9mm_P1.27mm,C5200239,2,Skyworks SI8271GB-IS,expand

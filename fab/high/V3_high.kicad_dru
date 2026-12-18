@@ -1,0 +1,76 @@
+(version 1)
+# V3 custom rules (2 oz outer / 1 oz inner, JLC 4-layer 1.6 mm). Impedances are estimates: confirm with the fab calculator.
+
+(rule "USB 90R pairs"
+	(condition "A.NetClass == 'USB_90R'")
+	(constraint diff_pair_gap (min 0.18) (opt 0.2) (max 0.22))
+	(constraint track_width (min 0.28) (opt 0.3) (max 0.32))
+	(constraint diff_pair_uncoupled (max 3mm))
+	(constraint skew (max 0.15mm)))
+
+(rule "Ethernet 100R pairs"
+	(condition "A.NetClass == 'ETH_100R'")
+	(constraint diff_pair_gap (min 0.23) (opt 0.25) (max 0.27))
+	(constraint track_width (min 0.23) (opt 0.25) (max 0.27))
+	(constraint diff_pair_uncoupled (max 5mm))
+	(constraint skew (max 0.25mm)))
+
+(rule "Kelvin sense pairs matched"
+	(condition "A.NetClass == 'Sense' && A.inDiffPair('*')")
+	(constraint skew (max 1mm)))
+
+# ---- 12 A track widths, per pin -------------------------------------------------
+# Wide copper in open board, a pin-width neck wherever a track touches a part's
+# courtyard. The router takes its width ('opt') from the rule that matches where
+# you START the route: start at a pin -> neck width; start in open board or from
+# the end of a neck -> wide. Later rules win, so the generic rules come first.
+# DRC checks only 'min' (open copper must be >= 1.5 mm; necks only inside courtyards).
+
+(rule "12A: open board, wide"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track'")
+	(constraint track_width (min 1.5mm) (opt 3.0mm)))
+
+(rule "12A: at small pins (any courtyard: SOIC, 0603, FET source pins, IDC, test points)"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && A.intersectsCourtyard('*')")
+	(constraint track_width (min 0.3mm) (opt 0.5mm)))
+
+(rule "12A: at R1S PS1/PS2 (1.2 mm pads) and the GND_LB test loop TP36"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && (A.intersectsCourtyard('PS1') || A.intersectsCourtyard('PS2') || A.intersectsCourtyard('TP36'))")
+	(constraint track_width (min 0.3mm) (opt 1.0mm)))
+
+(rule "12A: at 2 mm pads (shunts R1-R4, TVS D1, fuse holder F1)"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && (A.intersectsCourtyard('R1') || A.intersectsCourtyard('R2') || A.intersectsCourtyard('R3') || A.intersectsCourtyard('R4') || A.intersectsCourtyard('D1') || A.intersectsCourtyard('F1'))")
+	(constraint track_width (min 0.3mm) (opt 2.0mm)))
+
+(rule "12A: Q7 drain pad (+HV, 1.9 mm); its source pins fall back to 0.5"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && A.intersectsCourtyard('Q7') && A.NetName == '+HV'")
+	(constraint track_width (min 0.3mm) (opt 1.8mm)))
+
+(rule "12A: Q1-Q6 drain tabs (4.4 mm); their source pins fall back to 0.5"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && A.intersectsCourtyard('Q?') && (A.NetName == 'A_POS' || A.NetName == 'B_POS' || A.NetName == 'A_NEG' || A.NetName == 'B_NEG' || A.NetName == 'Net-(Q2-D)' || A.NetName == 'Net-(Q3-D)')")
+	(constraint track_width (min 0.3mm) (opt 4.0mm)))
+
+(rule "12A: cycler turrets J1/J2/J13/J14 (4.5 mm pads)"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && (A.intersectsCourtyard('J1') || A.intersectsCourtyard('J2') || A.intersectsCourtyard('J13') || A.intersectsCourtyard('J14'))")
+	(constraint track_width (min 0.3mm) (opt 3.0mm)))
+
+(rule "12A: cell tab pads J3-J6 (14 mm)"
+	(condition "A.NetClass == 'Power_12A' && A.Type == 'Track' && (A.intersectsCourtyard('J3') || A.intersectsCourtyard('J4') || A.intersectsCourtyard('J5') || A.intersectsCourtyard('J6'))")
+	(constraint track_width (min 0.3mm) (opt 5.0mm)))
+# ----------------------------------------------------------------------------------
+
+(rule "12 A copper: 0.4 mm clearance for tracks and fills"
+	(condition "A.NetClass == 'Power_12A' && (A.Type == 'Track' || A.Type == 'Zone')")
+	(constraint clearance (min 0.4)))
+
+(rule "Plane vias solid"
+	(condition "A.Type == 'Via' && B.Type == 'Zone'")
+	(constraint zone_connection solid))
+
+# Stock footprint with a hole-to-pad gap below the rule (GCT land pattern): keep last so it wins.
+(rule "Hole clearance (board floor is lowered only for the J7 exception below)"
+	(constraint hole_clearance (min 0.25)))
+
+(rule "J7 USB4105 stock land pattern"
+	(condition "A.memberOfFootprint('J7') && B.memberOfFootprint('J7')")
+	(constraint hole_clearance (min 0.15)))

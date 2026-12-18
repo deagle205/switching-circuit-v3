@@ -1,0 +1,192 @@
+(footprint "CellTab_Pad_14x32mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Cell tab clamp pad for a ~6.35 mm wide, ~25 mm long tab: bare ENIG copper 14 x 32 mm on top (mask open), same copper on the bottom under mask, 5 stitching holes beyond the tab. Origin = centre of the pad end at the board edge; put the board edge 0.6 mm above the origin. Silk ticks at 26 mm mark the end of a 1 in tab. Clamp sits off the board.")
+	(tags "battery cell tab clamp pad")
+	(property "Reference" "REF**"
+		(at 0 34.5 0)
+		(layer "F.Fab")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CellTab_Pad_14x32mm"
+		(at 0 36 0)
+		(layer "F.Fab")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0003")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0004")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -8.5 26)
+		(end -7.4 26)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0010")
+	)
+	(fp_line
+		(start 7.4 26)
+		(end 8.5 26)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0011")
+	)
+	(fp_rect
+		(start -7 0)
+		(end 7 32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0012")
+	)
+	(fp_line
+		(start -3.175 0)
+		(end -3.175 25.4)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0013")
+	)
+	(fp_line
+		(start 3.175 0)
+		(end 3.175 25.4)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0014")
+	)
+	(fp_rect
+		(start -7.5 -0.5)
+		(end 7.5 32.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0015")
+	)
+	(fp_rect
+		(start -7.5 -0.5)
+		(end 7.5 32.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0016")
+	)
+	(fp_text user "TAB"
+		(at 0 12 90)
+		(layer "F.Fab")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0017")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 16)
+		(size 14 32)
+		(layers "F.Cu" "F.Mask")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0020")
+	)
+	(pad "1" smd rect
+		(at 0 16)
+		(size 14 32)
+		(layers "B.Cu")
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0021")
+	)
+	(pad "1" thru_hole circle
+		(at -5 29.5)
+		(size 1.2 1.2)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0023")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 29.5)
+		(size 1.2 1.2)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0024")
+	)
+	(pad "1" thru_hole circle
+		(at 0 29.5)
+		(size 1.2 1.2)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0025")
+	)
+	(pad "1" thru_hole circle
+		(at 2.5 29.5)
+		(size 1.2 1.2)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0026")
+	)
+	(pad "1" thru_hole circle
+		(at 5 29.5)
+		(size 1.2 1.2)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6b1f8c1e-1a0e-4a55-9a8e-2f0c6a1d0027")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,18 @@
+Manufacturer Part Number,Manufacturer,Quantity (1 set),Reference Designators,Board,Description,Notes
+1502-2,Keystone Electronics,4,"J1,J2,J13,J14",high/low,"Double turret terminal, 1.57 mm board","THT, hand-solder"
+PEC03SAAN,Sullins Connector Solutions,2,"J10,J11",main,1x03 2.54 mm pin header (SWD),"THT, hand-solder"
+61201421621,Wurth Elektronik,2,"J15,J16",main/high,WR-BHD 2x07 2.54 mm box header,"THT, hand-solder"
+61201021621,Wurth Elektronik,2,"J17,J18",main/low,WR-BHD 2x05 2.54 mm box header,"THT, hand-solder"
+B3F-1000,Omron Electronics,3,"SW3,SW4,SW5",main,"6x6 mm THT tactile switch (BOOT 2350, BOOT 2040, RESET)","THT, hand-solder"
+178.6165.0001,Littelfuse,1,F1,high,"ATO blade fuse holder, PCB mount, 30 A","THT, hand-solder"
+0257015.PXPV,Littelfuse,2,F1 (fuse),high,ATO blade fuse 15 A 32 V (1 + 1 spare),plugs into F1
+EC11E18244A5,Alps Alpine,1,SW1,main,"EC11E rotary encoder with push switch, vertical (check shaft length/detents before buying)","THT, hand-solder"
+B4B-XH-A,JST Sales America,1,J12,main,XH 4-pin 2.5 mm vertical header (OLED),"THT, hand-solder"
+AP63203WU-7,Diodes Incorporated,1,U20,main,"3.3 V 2 A buck, TSOT-23-6","SMD, JLC has 0 stock: hand-solder"
+R1S-0512-R,RECOM Power,2,"PS1,PS2",high,"1 W isolated DC/DC 5 V -> 12 V, SMD-5","SMD, JLC has 0 stock: hand-solder"
+WSK25125L000FEA,Vishay Dale,4,"R1,R2,R3,R4",high/low,5 mOhm 1% 1 W 4-terminal 2512 shunt,"SMD, JLC has 2 in stock: hand-solder"
+CAS-120A1,Nidec Copal Electronics,1,SW2,main,"SPDT slide switch, J-lead SMD (POWER)","SMD, JLC has 0 stock: hand-solder"
+3002,Keystone Electronics,1,BT1,main,"CR2032 coin cell holder, SMD","SMD, JLC has 0 stock: hand-solder"
+CR2032,"(any, e.g. Panasonic CR-2032/BN)",1,BT1 (cell),main,CR2032 lithium coin cell,goes in BT1
+"(2x07 IDC ribbon socket, 2.54 mm)",(pick on Digi-Key),4,cables J15-J16,-,"IDC female socket for 1.27 mm ribbon, 14 pos (2 per cable)","with 14-way 1.27 mm flat ribbon, or buy a pre-made 2x07 IDC cable"
+"(2x05 IDC ribbon socket, 2.54 mm)",(pick on Digi-Key),4,cables J17-J18,-,"IDC female socket for 1.27 mm ribbon, 10 pos (2 per cable)","with 10-way 1.27 mm flat ribbon, or buy a pre-made 2x05 IDC cable"

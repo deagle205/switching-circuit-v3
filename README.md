@@ -2,11 +2,12 @@
 
 Next-generation board for the battery-cell switching rig. One cell with four tabs (A+, B+, A−, B−) sits on a Neware BTS4000 cycler channel (5 V, 12 A max, 4-wire). The board switches each tab in and out at 5 kHz+ and measures every path's current at well over 1 kHz. A design requirement is **zero drain and zero extra charge** on the cell when the switches are off.
 
-**Status (2026-11-25):** the schematic is complete and passes ERC except for 6 expected items (listed below). The PCB has not been started.
+**Status (2026-12-18):** schematic and PCB are complete and ready for a JLCPCB order. The three boards (main, high-side switch, low-side switch) are drawn in one KiCad file. They are also split into separate boards under `fab/`, each with Gerbers, a JLC BOM and a CPL (SMD parts only). DRC shows 0 unconnected items. ERC has 7 expected items.
 
 ## Quick look
 
 - **Schematic PDF:** [`exports/Switching_Circiut_V3_schematic.pdf`](exports/Switching_Circiut_V3_schematic.pdf)
+- **Fab files (JLCPCB):** `fab/main`, `fab/high`, `fab/low`: `*_gerbers.zip`, `*_BOM.csv`, `*_CPL.csv`. Parts JLC does not place (through-hole parts, plus SMD parts JLC has no stock of) are in [`fab/V3_DigiKey_order.csv`](fab/V3_DigiKey_order.csv).
 - **Bill of materials:** [`exports/Switching_Circiut_V3_BOM.csv`](exports/Switching_Circiut_V3_BOM.csv)
 - **Design reasoning and part choices:** [`docs/Switch_Charging_V3_Design_Notes.docx`](docs/Switch_Charging_V3_Design_Notes.docx)
 - **Breadboard proof of concept:** [`docs/V3_Breadboard_Test_Report.docx`](docs/V3_Breadboard_Test_Report.docx). All six requirement tests passed, including 0 µA cell drain with the gates off.
